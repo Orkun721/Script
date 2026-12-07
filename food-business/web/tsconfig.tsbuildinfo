@@ -1,0 +1,1 @@
+{"root":["./src/App.tsx","./src/main.tsx","./src/components/Icon.tsx","./src/components/ui.tsx","./src/dev/mock.ts","./src/lib/nui.ts","./src/lib/store.ts","./src/lib/types.ts","./src/screens/Bill.tsx","./src/screens/Boss.tsx","./src/screens/CookMenu.tsx","./src/screens/Creator.tsx","./src/screens/PackageMenu.tsx","./src/screens/Register.tsx"],"version":"5.6.3"}
